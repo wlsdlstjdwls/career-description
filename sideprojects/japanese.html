@@ -1,39 +1,81 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" class="js">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
-  <title>도쿄 코코로 일본어 학교</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=3" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>일본어학교 수료증 | 김성진</title>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
   <style>
+    :root {
+      --sans: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      --bg: #ffffff; --ink: #111111; --fg: #3a3a3a; --dim: #767676; --line: #ebebe8; --chip: #f4f4f2;
+    }
+    body.dark { --bg: #121212; --ink: #f4f4f4; --fg: #cfcfcf; --dim: #969696; --line: #272727; --chip: #1e1e1e; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: sans-serif;
-      margin: 20px;
+      font-family: var(--sans); font-size: 15px; line-height: 1.75;
+      color: var(--fg); background: var(--bg);
+      -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: anywhere;
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+    a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: var(--dim); }
+    a:hover { text-decoration-color: var(--ink); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 32px; }
+    .topnav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .topnav .wrap { display: flex; align-items: center; height: 56px; font-size: 13.5px; font-weight: 500; }
+    header { padding: 48px 0 32px; }
+    h1 { font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.25; color: var(--ink); }
+    .meta { margin-top: 6px; font-size: 14px; color: var(--dim); }
+    main { padding-bottom: 72px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; align-items: start; }
+    figure.wide { grid-column: 1 / -1; }
+    /* 사진이 오기 전에는 같은 크기의 빈 칸을 두고, 오면 부드럽게 나타낸다 */
+    .shot { display: block; background: var(--chip); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+    .shot img { display: block; width: 100%; height: auto; }
+    .js .shot img { opacity: 0; transition: opacity .35s ease; }
+    .js .shot img.in { opacity: 1; }
+    figcaption { margin-top: 8px; font-size: 13px; color: var(--dim); }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 20px; }
+      header { padding: 32px 0 24px; }
+      h1 { font-size: 24px; }
+      .grid { grid-template-columns: 1fr; }
     }
-    .grid img {
-      width: 100%;
-      height: auto;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      object-fit: cover;
-    }
-    @media (max-width: 600px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
-    }
+    @media (prefers-reduced-motion: reduce) { .js .shot img { transition: none; } }
+    @media print { .topnav { display: none; } .js .shot img { opacity: 1; } }
   </style>
+  <noscript><style>.js .shot img { opacity: 1; }</style></noscript>
 </head>
-<body>
-  <h1>도쿄 코코로 일본어 학교 （<a href="https://www.tokyococoro.jp/ko" target="_blank">東京こころ日本語学校</a>）</h1>
-  <div class="grid">
-    <img src="../assets/projectImages/japanese/certificate_of_completion.JPG" alt="화면 1" />
-    <img src="../assets/projectImages/japanese/certificate_of_attendance_and_grades.JPG" alt="화면 2" />
-  </div>
+<body class="light">
+  <nav class="topnav"><div class="wrap"><a href="../index.html#etc">이력서로 돌아가기</a></div></nav>
+  <header><div class="wrap">
+    <h1>도쿄 코코로일본어학교</h1>
+    <p class="meta"><a href="https://www.tokyococoro.jp/ko" target="_blank" rel="noopener">東京こころ日本語学校</a> / 6개월 과정 / 사진을 누르면 원본이 새 창으로 열립니다</p>
+  </div></header>
+  <main><div class="wrap">
+    <div class="grid">
+      <figure>
+        <a class="shot" href="../assets/projectImages/japanese/certificate_of_completion.JPG" target="_blank" rel="noopener"><img src="../assets/projectImages/japanese/certificate_of_completion.JPG" alt="수료증" width="4032" height="3024" loading="lazy" /></a>
+        <figcaption>수료증</figcaption>
+      </figure>
+      <figure>
+        <a class="shot" href="../assets/projectImages/japanese/certificate_of_attendance_and_grades.JPG" target="_blank" rel="noopener"><img src="../assets/projectImages/japanese/certificate_of_attendance_and_grades.JPG" alt="출석 및 성적 증명서" width="4032" height="3024" loading="lazy" /></a>
+        <figcaption>출석 및 성적 증명서</figcaption>
+      </figure>
+    </div>
+  </div></main>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('cv-dir'); } catch (e) {}
+      if (saved === 'dark') document.body.className = 'dark';
+      document.querySelectorAll('.shot img').forEach(function (img) {
+        function show() { img.classList.add('in'); }
+        if (img.complete) show(); else { img.addEventListener('load', show); img.addEventListener('error', show); }
+      });
+    })();
+  </script>
 </body>
 </html>

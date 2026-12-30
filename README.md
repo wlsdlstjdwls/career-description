@@ -26,8 +26,8 @@ Java/Spring과 Oracle 기반 대규모 백오피스 환경에서 성능 최적�
 | 분류 | 기술 |
 |------|------|
 | Backend | Java, Spring MVC, Spring Boot, Spring Batch, JWT, Maven, Gradle |
-| Frontend | Javascript ES5/ES6, React, ExtJS, jQuery |
-| AI · 자동화 | AI 자동화 개발, Claude Code, Claude API |
+| Frontend | React + Vite, TypeScript, Javascript ES5/ES6, ExtJS, jQuery |
+| AI · 자동화 | OpenAI, Claude Code, Claude API, Claude Cowork · AI 코딩 에이전트 기반 개발 프로세스 구성 |
 | Data / Infra | Oracle, MariaDB, MyBatis, JPA, QueryDSL, Redis, AWS EC2, Docker, Nginx, Jenkins |
 
 ---
@@ -70,7 +70,8 @@ Java/Spring과 Oracle 기반 대규모 백오피스 환경에서 성능 최적�
 
 | 프로젝트 | 기간 | 설명 | 링크 |
 |---------|------|------|------|
-| Fitness In Service | 2025.10 — 진행중 | 헬스장 통합 관리 플랫폼 (Spring Boot 멀티모듈) · 회원 앱 iOS/Android 출시 · Toss Payments 실결제 연결 예정 | [beta.fitness-trainer-assistant.ai.kr](https://beta.fitness-trainer-assistant.ai.kr) |
+| Fitness In Service | 2025.10 — 진행중 | 헬스장 통합 관리 플랫폼 (Spring Boot 멀티모듈) · 회원 앱(FITIN, React + Capacitor) 직접 개발해 iOS/Android 출시 · 공통 UI 키트(@fitinx/ui) 제작 · Claude Code 활용 개발 · Toss Payments 실결제 연결 예정 | [관리자 웹](https://beta.fitness-trainer-assistant.ai.kr) · [회원 앱 웹](https://fitness-trainer-assistant.ai.kr) · [App Store](https://apps.apple.com/kr/app/id6812426084) · [Google Play](https://play.google.com/store/apps/details?id=com.fitin.android) |
+| 다녀감 | 2026.09 — 진행중 | 현장 방문 업무 멀티테넌트 서비스 백엔드 (Spring Boot 멀티모듈, Spring Modulith) · 25개 도메인, 456개 API · 운영 배포 · Claude Code 활용 개발 | [danyeogam.ai.kr](https://danyeogam.ai.kr) |
 | Deepit | 2023.01 — 2024.06 | 주식 정보 제공 앱 (Spring Batch, JPA, QueryDSL) | [GitLab](https://gitlab.com/deepit-labs) |
 | 학원 페이지 | 2020.10 — 2020.11 | 반응형 학원 소개 웹페이지 | [GitLab](https://gitlab.com/whor/educational-institute) |
 
